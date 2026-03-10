@@ -1,0 +1,90 @@
+﻿@{
+    ViewData["Title"] = "LH Pet🐾";
+}
+
+<div class="container mt-4">
+
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold titulo-animado">>>>>>> Sistema de Controle Interno <<<<<<</h1>
+        <h3 class="titulo-animado">LHPet🐾</h3>
+        <hr />
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header bg-dark text-white">
+            Lista de Clientes
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-hover table-bordered table-striped">
+
+                <thead class="table-secondary">
+                    <tr>
+                        <th>Id</th>
+                        <th>Nome</th>
+                        <th>CPF</th>
+                        <th>Email</th>
+                        <th>Paciente (Pet)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var item in ViewBag.listaClientes)
+                    {
+                        <tr>
+                            <th scope="row">@item.Id</th>
+                            <td>@item.Nome</td>
+                            <td>@item.Cpf</td>
+                            <td>@item.Email</td>
+                            <td>@item.Paciente</td>
+                        </tr>
+                    }
+
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+
+    <div class="card shadow">
+
+        <div class="card-header bg-dark text-white">
+            Lista de Fornecedores
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-hover table-bordered table-striped">
+
+                <thead class="table-secondary">
+                    <tr>
+                        <th>Id</th>
+                        <th>Nome</th>
+                        <th>CNPJ</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var item in ViewBag.listaFornecedores)
+                    {
+                        <tr>
+                            <th scope="row">@item.Id</th>
+                            <td>@item.Nome</td>
+                            <td>@item.Cnpj</td>
+                            <td>@item.Email</td>
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+
+</div>
